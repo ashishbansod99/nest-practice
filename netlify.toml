@@ -5,11 +5,18 @@
   functions = "netlify/functions"
 
 [build.environment]
-  NODE_VERSION = "22"
-  AWS_LAMBDA_JS_RUNTIME = "nodejs22.x"
+  NODE_VERSION = "24"
 
 [functions]
   node_bundler = "esbuild"
+  external_node_modules = [
+    "@nestjs/core",
+    "@nestjs/common",
+    "@nestjs/platform-express",
+    "reflect-metadata",
+    "rxjs",
+    "serverless-http"
+  ]
 
 [[redirects]]
   from = "/"
