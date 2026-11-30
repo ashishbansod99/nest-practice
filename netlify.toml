@@ -6,14 +6,10 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  AWS_LAMBDA_JS_RUNTIME = "nodejs22.x"
 
 [functions]
   node_bundler = "esbuild"
-  external_node_modules = [
-    "@nestjs/core",
-    "@nestjs/common",
-    "@nestjs/platform-express"
-  ]
 
 [[redirects]]
   from = "/"
