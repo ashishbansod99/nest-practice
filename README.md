@@ -1,43 +1,23 @@
+## Live Deployment
 
-# NestJS Assignment 1
+The NestJS application is successfully deployed on Render.
 
-## Objective
-Building foundations in NestJS and creating a custom controller.
+### API Endpoints
 
-## Technologies Used
-- Node.js
-- NestJS
-- TypeScript
-- npm
+- Default Route: https://nest-practice-1a9c.onrender.com/
+- Custom Route: https://nest-practice-1a9c.onrender.com/hello
 
-## Installation
+### Expected Output
 
-npm install
+- GET / : Hello World!
+- GET /hello : Hello from TuteDude!
 
-## Run Application
+### Deployment Platform
 
-npm run start:dev
+Render Web Service
 
-## API Endpoints
+### Live Screenshots
 
-| Method | Route | Response |
-|--------|-------|----------|
-| GET | / | Hello World! |
-| GET | /hello | Hello from HelloController! |
+![Default Route](screenshots/Live-Default-Route.png)
 
-## Controller Responsibilities
-
-Controllers in NestJS handle incoming HTTP requests
-and return responses to clients. The @Controller()
-decorator defines the route prefix, and @Get()
-handles HTTP GET requests.
-
-## Screenshots
-
-### Screenshot 1 - Default Route
-
-![Default Route](screenshots/Screenshot-1.png)
-
-### Screenshot 2 - Hello Controller
-
-![Hello Controller](screenshots/Screenshot-2.png)
+![Hello Route](screenshots/Live-Hello-Route.png)
